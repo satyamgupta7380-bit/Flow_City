@@ -1,0 +1,16 @@
+**
+!*.jsx
+!*.css
+!*.mjs
+!*.html
+!city.json
+!indore.json
+!demo-roads.json
+!package*.json
+!requirements.txt
+!predict.py
+!vehicle_ai.py
+!public/
+!public/**
+*test*.mjs
+smoke.mjs

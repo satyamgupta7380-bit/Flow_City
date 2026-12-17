@@ -1,0 +1,185 @@
+.access {
+  --accent: #235eea;
+  --wash: #e3edff;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 46% 54%;
+  background: white;
+}
+.official {
+  --accent: #076e65;
+  --wash: #d9f3ed;
+}
+.identity {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(34px, 5vw, 84px);
+  background: linear-gradient(120deg, var(--wash), #fafcff);
+}
+.identity .brand span,
+.accessBody a:not(.primary),
+.intro span {
+  color: var(--accent);
+}
+.identity .brand b,
+.accessBody .primary {
+  background: var(--accent);
+}
+.identity .brand,
+.intro {
+  position: relative;
+  z-index: 1;
+}
+.intro {
+  margin-top: 10vh;
+  max-width: 520px;
+}
+.intro span {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.intro h1 {
+  margin-top: 14px;
+  font-size: clamp(36px, 4.1vw, 68px);
+  letter-spacing: -0.045em;
+  line-height: 1.06;
+}
+.intro p {
+  font-size: 18px;
+  max-width: 380px;
+  color: #465977;
+  margin: 20px 0 280px;
+}
+.illustration {
+  position: absolute;
+  width: 100%;
+  height: 49%;
+  left: 0;
+  bottom: 0;
+  mask-image: linear-gradient(transparent, #000 39%);
+}
+.accessBody {
+  display: grid;
+  place-items: center;
+  padding: 40px 24px;
+}
+.accessBody > div {
+  width: min(100%, 422px);
+}
+.portalTabs {
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  background: #edf1f7;
+  border-radius: 14px;
+  margin-bottom: 32px;
+}
+.portalTabs a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 4px;
+  border-radius: 10px;
+}
+.accessBody .portalTabs a:not([aria-current]) {
+  color: #53637c;
+}
+.portalTabs [aria-current] {
+  background: white;
+  box-shadow: 0 2px 6px #25385416;
+}
+.accessBody h2 {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.accessBody p {
+  margin: 8px 0 24px;
+  font-size: 15px;
+}
+.accessBody form {
+  display: grid;
+  gap: 17px;
+}
+.accessBody label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.accessBody input {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ced8e6;
+  border-radius: 11px;
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 7px;
+}
+.accessBody input:focus {
+  outline: 3px solid var(--wash);
+  border-color: var(--accent);
+}
+.passwordBox {
+  position: relative;
+}
+.passwordBox input {
+  padding-right: 48px;
+}
+.passwordBox button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 48px;
+  color: #64748b;
+}
+.accessBody .primary {
+  margin-top: 5px;
+  min-height: 49px;
+}
+.accessBody .other {
+  text-align: center;
+  margin: 24px 0 0;
+}
+.other a {
+  font-weight: 600;
+  text-decoration: none;
+}
+.accessBody [role="alert"] {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .access {
+    display: block;
+  }
+  .identity {
+    background: white;
+    padding: 24px 22px 0;
+  }
+  .intro,
+  .illustration {
+    display: none;
+  }
+  .accessBody {
+    padding: 27px 22px;
+  }
+  .portalTabs {
+    margin-bottom: 24px;
+  }
+  .accessBody h2 {
+    font-size: 26px;
+  }
+}
+.helpLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  margin-top: 18px;
+}

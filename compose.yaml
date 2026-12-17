@@ -1,0 +1,41 @@
+services:
+  ai:
+    build: .
+    volumes:
+      - ./vehicle-data:/app/vehicle-data
+    environment:
+      - VEHICLE_API_TOKEN=${VEHICLE_API_TOKEN:?Set VEHICLE_API_TOKEN in .env}
+      - VEHICLE_CALLBACK_URL=http://app:31495/api/vehicle-events
+      - CITY_NAME
+      - CITY_STATE
+      - CITY_COUNTRY
+      - MAP_CENTER
+      - MAP_ZOOM
+      - MAP_BOUNDS
+      - YOLO_MODEL_PATH
+      - YOLO_CONFIDENCE
+      - YOLO_FRAME_STRIDE
+      - YOLO_CLASSES
+      - YOLO_IMAGE_SIZE
+      - YOLO_MAX_SAMPLES
+      - MAX_UPLOAD_MB
+      - CCTV_STREAM_URLS
+      - CCTV_INTERVAL_SECONDS
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    depends_on: [ai]
+    ports: ["127.0.0.1:31495:31495"]
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: "31495"
+      PYTHON: python3
+      FASTAPI_URL: http://ai:8150
+      FLOWCITY_DB: /data/flowcity.sqlite
+    volumes:
+      - records:/data
+volumes:
+  records:
+

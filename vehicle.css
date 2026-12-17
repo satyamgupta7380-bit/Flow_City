@@ -1,0 +1,186 @@
+.vd,
+.vdLayout,
+.vdChart,
+.vdMetrics,
+.vdLayout > * {
+  min-width: 0;
+}
+.vd {
+  grid-template-columns: minmax(0, 1fr);
+}
+.vdLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.vdBadge,
+.density {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 8px;
+  color: #1548ac;
+  background: #e3eeff;
+}
+.vdBadge.live,
+.density.Low {
+  background: #dcf7e9;
+  color: #075539;
+}
+.density.Moderate {
+  background: #fff3c7;
+  color: #824900;
+}
+.density.Heavy,
+.density.Severe {
+  background: #ffe2db;
+  color: #9f2b15;
+}
+.density.Severe {
+  background: #b22442;
+  color: white;
+}
+.vdSource {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.vd .entryForm input[hidden] {
+  display: none;
+}
+.vd .dropVideo {
+  border: 1.5px dashed var(--accent);
+  padding: 28px 14px;
+  border-radius: 15px;
+  display: grid;
+  justify-items: center;
+  background: var(--tint);
+  color: var(--accent);
+  overflow-wrap: anywhere;
+  grid-template-columns: minmax(0, 1fr);
+}
+.vd .dropVideo.over {
+  outline: 3px solid var(--accent);
+}
+.vd .vdProgress {
+  display: grid;
+  gap: 6px;
+  text-transform: capitalize;
+  color: var(--accent);
+}
+.vd progress {
+  width: 100%;
+  accent-color: var(--solid);
+}
+.vdHistory {
+  display: grid;
+  gap: 8px;
+  overflow: auto;
+  max-height: 320px;
+}
+.vdHistory button {
+  display: grid;
+  text-align: left;
+  justify-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--edge);
+  background: var(--wash);
+  border-radius: 12px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+.vdHistory button[aria-pressed="true"] {
+  background: var(--tint);
+  border-color: var(--accent);
+}
+.vdResult img {
+  display: block;
+  width: 100%;
+  background: #102642;
+  border-radius: 12px;
+  max-height: 460px;
+  object-fit: contain;
+}
+.vdScrub {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+}
+.vdScrub input {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--solid);
+}
+.vdMetrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.vdMetrics > div {
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--wash);
+  text-transform: capitalize;
+}
+.vdMetrics b {
+  font-size: 23px;
+}
+.vd .entry {
+  flex-wrap: wrap;
+}
+.vd .entry > div {
+  flex: 1 0 160px;
+}
+.vd .entry > .inline {
+  justify-content: flex-end;
+  margin: 0;
+}
+.vd .inline i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.vdChart {
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  padding: 12px;
+  background: var(--paper);
+  font-size: 12px;
+}
+.vdChart h3 {
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+.vdChart .recharts-cartesian-axis-tick-value {
+  fill: var(--sub);
+}
+.vdChart .recharts-tooltip-wrapper {
+  color: #18283b;
+}
+.vd [role="alert"] {
+  color: #bf3041;
+}
+.night .vd [role="alert"] {
+  color: #ff99a6;
+}
+@media (max-width: 850px) {
+  .vdLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vdChart {
+    padding: 8px;
+  }
+  .vd .panel {
+    padding: 14px;
+  }
+  .vd .entry > .inline {
+    justify-content: flex-start;
+  }
+}

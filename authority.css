@@ -1,0 +1,755 @@
+.flow.command {
+  --wash: #f3f6fb;
+  --ink: #142641;
+  --sub: #526581;
+  --edge: #dce4ef;
+  --tint: #eaf1ff;
+  --accent: #154fc5;
+  --blue: var(--accent);
+  --solid: #215bd8;
+  --shadow: 0 2px 5px #172c4e08;
+  font-variant-numeric: tabular-nums;
+}
+.command.night {
+  --wash: #0b1528;
+  --ink: #eff5ff;
+  --sub: #b0c3de;
+  --edge: #2d405b;
+  --tint: #1f385e;
+  --accent: #a6caff;
+  --paper: #14233a;
+}
+.flow.command .rail {
+  background: linear-gradient(165deg, #10264c, #0a1932 68%, #0c2345);
+}
+.command .rail .brand span,
+.command .rail .portalName {
+  color: #acd3ff;
+}
+.command .rail .brand b {
+  background: #397aff;
+  color: white;
+}
+.command .railLinks button[aria-current] {
+  background: linear-gradient(100deg, #2555cf, #266ce6);
+  color: white;
+  box-shadow: 0 4px 14px #03112844;
+}
+.command .railLinks small {
+  color: #92acd1;
+}
+.command .railUser span {
+  background: #254374;
+  color: #d9ebff;
+}
+.command .barTitle,
+.opsCrumb,
+.jumpButton,
+.sampleStamp,
+.opsPageHeading small,
+.command .planKicker,
+.staffIdentity small,
+.opsSummary > div,
+.noticePreview > div,
+.staffIdentity,
+.forecastReadout,
+.forecastReadout span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.command .barTitle {
+  font-size: 17px;
+  letter-spacing: -0.4px;
+}
+.opsCrumb {
+  font-weight: 550;
+  color: var(--sub);
+  font-size: 14px;
+}
+.jumpButton,
+.command .sampleStamp {
+  background: var(--wash);
+  color: var(--sub);
+  font-size: 12px;
+  border: 1px solid var(--edge);
+  padding: 8px 11px;
+  border-radius: 10px;
+}
+.jumpButton kbd {
+  border-radius: 5px;
+  padding: 2px 6px;
+  background: var(--paper);
+  border: 1px solid var(--edge);
+  font: inherit;
+}
+.command .jumpMenu {
+  width: min(92vw, 465px);
+  border-radius: 18px;
+  padding: 12px;
+  max-height: 75dvh;
+  overflow: auto;
+  margin: auto;
+  border: 1px solid var(--edge);
+  background: var(--paper);
+  color: var(--ink);
+}
+.command .jumpMenu::backdrop {
+  background: #06122788;
+  backdrop-filter: blur(4px);
+}
+.jumpMenu form,
+.jumpMenu > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px;
+  width: 100%;
+  border-radius: 9px;
+  font-size: 14px;
+}
+.jumpMenu form {
+  margin-bottom: 8px;
+  background: var(--wash);
+}
+.jumpMenu input {
+  flex: 1;
+  background: none;
+  border: none;
+  min-width: 0;
+  color: var(--ink);
+}
+.jumpMenu > button svg:last-child {
+  margin-left: auto;
+}
+.jumpMenu > button:hover,
+.jumpMenu > button:focus-visible {
+  background: var(--tint);
+}
+.command .canvas {
+  gap: 18px;
+  max-width: 1600px;
+  padding-inline: clamp(18px, 2.2vw, 36px);
+}
+.command .panel,
+.command .stat,
+.opsSummary {
+  background: var(--paper);
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.command .panel {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  gap: 16px;
+}
+.command .panel h2 {
+  font-size: 18px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.command .panel h2 svg {
+  color: var(--accent);
+}
+.command .panelTitle {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.command .canvas h1 {
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  font-size: clamp(24px, 2.1vw, 34px);
+}
+.command .opsPageHeading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.command .opsPageHeading small,
+.command .planKicker {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.command .primary,
+.command .segments .sel,
+.command .inline .action.sel,
+.command .canvas > .panelTitle .action {
+  color: white;
+  background: var(--solid);
+  box-shadow: 0 2px 5px #1347a81c;
+}
+.command .canvas > .panelTitle .action {
+  padding: 11px 16px;
+  border-radius: 10px;
+}
+.command .primary:hover,
+.command .canvas > .panelTitle .action:hover {
+  background: #184ab0;
+}
+.command .symbol.blue,
+.command .entry .symbol.blue,
+.command .entry .symbol:not(.amber, .red, .purple, .green) {
+  color: var(--accent);
+  background: var(--tint);
+}
+.command .opsHero {
+  background-image:
+    linear-gradient(100deg, #071937f7 2%, #0a2f60cb 42%, #12274c11 95%),
+    linear-gradient(115deg,#062849ed,#00729da1),url("/streets.svg");
+  background-position: center 26%;
+  border-radius: 17px;
+  padding: 26px 30px;
+}
+.command .opsHero small {
+  color: #a3d7ff;
+}
+.command .opsHero h1 {
+  font-size: clamp(30px, 2.5vw, 40px);
+}
+.command .opsLinks button,
+.command .opsHero .action {
+  border-radius: 10px;
+}
+.command .opsLinks button:first-child {
+  color: #102d56;
+  background: #eff7ff;
+}
+.command .opsLinks button:hover {
+  color: #142641;
+  background: white;
+}
+.command .stat {
+  padding: 16px;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+.command .stat small {
+  font-weight: 700;
+}
+.command .stat .symbol,
+.opsSummary .symbol {
+  border-radius: 12px;
+  width: 39px;
+  height: 39px;
+}
+.opsSummary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  padding: 16px 0;
+}
+.opsSummary > div {
+  padding: 2px 18px;
+  gap: 13px;
+}
+.opsSummary > div + div {
+  border-left: 1px solid var(--edge);
+}
+.opsSummary strong {
+  display: block;
+  font-size: 22px;
+  letter-spacing: -0.65px;
+  margin-top: 2px;
+}
+.command .opsSummary small {
+  font-weight: 650;
+}
+.command .opsMap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr);
+  align-items: start;
+  gap: 14px 20px;
+}
+.opsMap > .panelTitle {
+  grid-column: 1/-1;
+}
+.opsMap .cityCanvas {
+  height: 100%;
+  min-height: 420px;
+  grid-row: 2;
+  grid-column: 1;
+}
+.opsMap .mapInfo {
+  grid-column: 1;
+  grid-row: 3;
+}
+.opsMap > p {
+  grid-column: 1/-1;
+  grid-row: 4;
+  font-size: 12px;
+}
+.roadList {
+  grid-column: 2;
+  grid-row: 2/4;
+  display: grid;
+  gap: 10px;
+}
+.roadList button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 7px 10px;
+  text-align: left;
+  padding: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.roadList button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.roadList button:hover {
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.roadList small,
+.roadTrack {
+  grid-column: 1/-1;
+}
+.roadTrack,
+.zoneMeter {
+  background: var(--edge);
+  height: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.roadTrack i,
+.zoneMeter i {
+  display: block;
+  background: #0cac84;
+  height: 100%;
+  border-radius: inherit;
+}
+.roadTrack .hot {
+  background: #ed4961;
+}
+.roadTrack .warm {
+  background: #f8a22c;
+}
+.command .caseList button {
+  border-left: 4px solid var(--edge);
+  background: var(--paper);
+}
+.command .caseList button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.command .incidentDetail {
+  scroll-margin-top: 80px;
+}
+.command .caseReport {
+  border: 0;
+  border-left: 3px solid var(--accent);
+  border-radius: 3px 10px 10px 3px;
+  background: var(--tint);
+}
+.command .caseLog {
+  position: relative;
+  border-left: 2px solid var(--edge);
+  margin-left: 6px;
+  padding-left: 18px;
+}
+.command .caseLog:before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 8px;
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--tint);
+}
+.command .inboxDesk,
+.command .publishDesk {
+  grid-template-columns: minmax(0, 1.12fr) minmax(330px, 1fr);
+}
+.command .inboxDesk .caseLog {
+  background: var(--wash);
+  border-radius: 10px;
+  margin-left: 0;
+  padding: 15px;
+  border-left: 4px solid #e89932;
+  display: grid;
+  gap: 9px;
+}
+.command .inboxDesk .caseLog.handled {
+  border-color: #13ad84;
+}
+.command .inboxDesk .caseLog:before {
+  display: none;
+}
+.command .teamContact {
+  background: var(--wash);
+  padding: 12px 15px;
+  border-radius: 12px;
+}
+.command .teamContact .entry {
+  border: 0;
+  padding-top: 0;
+}
+.command .teamPhone .inline button {
+  background: var(--paper);
+  border: 1px solid var(--edge);
+}
+.command .teamPhone .inline button.primary {
+  background: var(--solid);
+}
+.command .inboxEmpty,
+.command .sosDesk .nothing {
+  padding: 40px 16px;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 12px;
+  background: var(--wash);
+  border-radius: 13px;
+  border: 1px dashed var(--edge);
+}
+.inboxEmpty svg {
+  color: var(--accent);
+}
+.command .sosDesk .nothing svg {
+  color: #0baa81;
+}
+.command .sosDesk .emergencyCard {
+  border-top: 4px solid #ec4660;
+}
+.command .sosDesk .emergencyCard .entry {
+  background: var(--wash);
+  padding: 15px;
+  border-radius: 10px;
+}
+.noticePreview {
+  background: var(--wash);
+  padding: 16px;
+  border-radius: 13px;
+  display: grid;
+  gap: 10px;
+}
+.noticePreview > div {
+  background: var(--paper);
+  padding: 12px;
+  align-items: flex-start;
+  border: 1px solid var(--edge);
+  border-radius: 11px;
+  overflow-wrap: anywhere;
+}
+.noticePreview > div > div {
+  min-width: 0;
+}
+.command .noticePreview p {
+  font-weight: 500;
+  white-space: pre-wrap;
+  margin: 6px 0;
+}
+.command .closures > .panel:first-child {
+  border-top: 4px solid #e59b20;
+}
+.command .notices > .panel:first-child {
+  border-top: 4px solid var(--solid);
+}
+.command .insightRows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.insightRows > .panelTitle,
+.insightRows > p {
+  grid-column: 1/-1;
+}
+.insightRows .entry {
+  padding: 16px;
+  border: 1px solid var(--edge);
+  border-radius: 13px;
+  background: var(--wash);
+}
+.insightRows .entry .symbol {
+  width: 30px;
+  height: 30px;
+}
+.insightRows .entry .red {
+  white-space: normal;
+}
+.command .insightRows select {
+  width: 100%;
+  background: var(--paper);
+  padding: 10px;
+  border-radius: 9px;
+}
+.forecastReadout {
+  padding: 12px 0;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.forecastReadout strong {
+  font-size: 21px;
+}
+.forecastReadout span {
+  margin-left: auto;
+  gap: 5px;
+}
+.command .opsTrends .bars > div > div {
+  background: linear-gradient(#448fee, #2155d4);
+  border-radius: 6px 6px 0 0;
+}
+.command .opsTrends .bars > div:hover > div {
+  background: #05a78c;
+}
+.command .opsTrends > .inline {
+  order: -1;
+  justify-content: flex-end;
+}
+.command .opsTrends > .inline a {
+  border: 1px solid var(--edge);
+  padding: 10px 15px;
+}
+.zoneMeter {
+  width: 24%;
+  align-self: center;
+  height: 7px;
+}
+.zoneMeter i {
+  background: #4a86eb;
+}
+.command .staffIdentity {
+  padding: 20px;
+  background:
+    linear-gradient(110deg, #0b254bf5, #113d6a99),
+    linear-gradient(115deg,#062849ed,#00729da1),url("/streets.svg") center/cover;
+  color: white;
+  border-radius: 12px;
+  gap: 15px;
+  overflow-wrap: anywhere;
+}
+.staffIdentity b {
+  background: #dbeaff;
+  color: #134992;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  flex: none;
+  border-radius: 50%;
+  font-size: 21px;
+}
+.staffIdentity > div {
+  min-width: 0;
+}
+.command .staffIdentity p,
+.command .staffIdentity small {
+  color: #e8f1ff;
+  margin-top: 5px;
+}
+.command .plannerHead {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--edge);
+}
+.command .planner .option.selected {
+  border-left-width: 4px;
+}
+.command .planner .startMap {
+  background-image: linear-gradient(#091e4266, #091e42ca), linear-gradient(115deg,#062849ed,#00729da1),url("/streets.svg");
+}
+@media (min-width: 1051px) {
+  .command {
+    --rail: 240px;
+  }
+}
+@media (max-width: 1180px) {
+  .opsCrumb,
+  .jumpButton kbd {
+    display: none;
+  }
+  .opsSummary > div {
+    padding-inline: 12px;
+  }
+  .command .stat {
+    padding: 13px;
+  }
+  .command .stat .symbol {
+    width: 32px;
+    height: 32px;
+  }
+}
+@media (max-width: 940px) {
+  .command .opsMap {
+    display: flex;
+    align-items: stretch;
+  }
+  .command .opsMap .cityCanvas {
+    min-height: 300px;
+    height: 44dvh;
+  }
+  .roadList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .roadList > .panelTitle {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 800px) {
+  .command .split,
+  .command .insightRows,
+  .command .inboxDesk,
+  .command .publishDesk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .command .canvas {
+    padding: 16px 12px 50px;
+    gap: 14px;
+  }
+  .command .barTitle {
+    font-size: 14px;
+    min-width: 0;
+  }
+  .jumpButton span {
+    display: none;
+  }
+  .jumpButton {
+    padding: 6px;
+    border-radius: 50%;
+  }
+  .opsSummary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 0;
+    padding: 12px 0;
+  }
+  .opsSummary > div:nth-child(odd) {
+    border: 0;
+  }
+  .opsSummary > div {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+  .opsSummary strong {
+    font-size: 18px;
+  }
+  .command .opsSummary small {
+    font-size: 11px;
+  }
+  .opsSummary .symbol {
+    width: 30px;
+    height: 30px;
+  }
+  .opsSummary .symbol svg {
+    width: 17px;
+  }
+  .command .opsHero {
+    padding: 22px 16px;
+  }
+  .command .opsHero h1 {
+    font-size: 26px;
+  }
+  .command .opsHero small {
+    font-size: 10px;
+    letter-spacing: 0.8px;
+  }
+  .command .opsHero p {
+    font-size: 13px;
+  }
+  .command .stat {
+    gap: 4px;
+  }
+  .command .stat strong {
+    font-size: 19px;
+  }
+  .command .opsTrends > .inline {
+    justify-content: flex-start;
+  }
+  .command .opsTrends > .inline a {
+    padding: 9px;
+    font-size: 12px;
+  }
+  .command .opsTrends .entry {
+    gap: 8px;
+  }
+  .zoneMeter {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .command .bar {
+    padding-inline: 10px;
+    gap: 6px;
+  }
+  .command .demoSwitch {
+    display: none;
+  }
+  .command .roadList {
+    grid-template-columns: 1fr;
+  }
+  .command .cityCard .panelTitle {
+    gap: 8px;
+  }
+  .command .canvas > .panelTitle h1 {
+    font-size: 21px;
+  }
+  .command .opsHero .action {
+    right: 9px;
+    top: 10px;
+  }
+  .command .canvas > .panelTitle .action {
+    padding: 9px 11px;
+  }
+  .command .stat small {
+    font-size: 11px;
+  }
+  .command .planKicker {
+    display: none;
+  }
+  .command .inboxDesk .teamContact .inline {
+    flex-wrap: wrap;
+  }
+  .command .barTitle {
+    line-height: 1.15;
+  }
+  .command .insightRows .entry {
+    padding: 12px;
+    gap: 8px;
+  }
+  .forecastReadout {
+    gap: 10px;
+  }
+  .command .insightRows .entry .symbol {
+    display: none;
+  }
+}
+.command .sampleMobile {
+  display: none;
+}
+.command .opsTrends .bars > div {
+  min-width: 44px;
+}
+.command .opsTrends .bars {
+  padding-bottom: 16px;
+}
+.command .noticePreview > div > div p {
+  overflow-wrap: anywhere;
+}
+.command .entryForm input:focus-visible,
+.command .entryForm select:focus-visible,
+.command .entryForm textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 560px) {
+  .command .sampleMobile {
+    display: block;
+    font-weight: 650;
+    color: var(--sub);
+    font-size: 11px;
+  }
+  .command .barTitle {
+    overflow-wrap: anywhere;
+  }
+  .command .panelTitle h2 {
+    font-size: 16px;
+  }
+}

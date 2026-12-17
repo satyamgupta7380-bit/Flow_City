@@ -1,0 +1,214 @@
+.ride {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: white;
+  z-index: 5;
+}
+.ride .direction,
+.ride footer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px max(18px, calc((100vw - 800px) / 2));
+  position: relative;
+}
+.ride .direction {
+  background: #046755;
+  color: white;
+  box-shadow: 0 3px 16px #10394533;
+  z-index: 1;
+  font-size: 17px;
+}
+.ride .direction > div,
+.ride footer > div {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ride .direction > div {
+  max-height: 24dvh;
+  overflow: auto;
+}
+.ride strong {
+  display: block;
+  font-size: 26px;
+  line-height: 1.25;
+}
+.ride button {
+  min-height: 44px;
+  border-radius: 22px;
+  padding: 0 14px;
+}
+.ride .direction button {
+  background: #ffffff20;
+  color: white;
+}
+.rideMap {
+  position: relative;
+  min-height: 0;
+}
+.rideMap .map {
+  height: 100%;
+  width: 100%;
+}
+.rideMap .gpsStatus,
+.viewToggle,
+.velocity {
+  position: absolute;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 3px 15px #182a4533;
+}
+.rideMap .gpsStatus {
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 16px;
+  max-width: 95%;
+  width: max-content;
+  text-align: center;
+  font-weight: 600;
+}
+.ride .gpsStatus button {
+  color: var(--blue);
+  min-height: 30px;
+}
+.ride .viewToggle {
+  bottom: 42px;
+  right: 16px;
+  background: white;
+  color: var(--blue);
+}
+.velocity {
+  bottom: 42px;
+  left: 16px;
+  font-weight: 700;
+  padding: 14px;
+}
+.velocity.tooFast {
+  background: #b92238;
+  color: white;
+}
+.ride .stepList {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: min(100%, 440px);
+  background: white;
+  padding: 16px 22px;
+  overflow: auto;
+  box-shadow: 4px 0 18px #22335520;
+}
+.stepList li {
+  padding: 12px 4px;
+  border-bottom: 1px solid #e0e6ef;
+}
+.stepList [aria-current] {
+  color: #056756;
+  font-weight: 700;
+}
+.ride footer {
+  text-align: center;
+  padding-bottom: max(15px, env(safe-area-inset-bottom));
+}
+.ride footer strong {
+  color: #046755;
+}
+.ride footer small {
+  color: var(--muted);
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ride footer button {
+  background: #eff3f8;
+}
+.ride footer .exitRide {
+  background: #ffeaed;
+  color: #b12134;
+}
+.ride progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  accent-color: #039679;
+  border: 0;
+}
+@media (max-width: 600px), (max-height: 500px) {
+  .ride .direction,
+  .ride footer {
+    gap: 8px;
+    padding: 12px;
+    font-size: 14px;
+  }
+  .ride strong {
+    font-size: 21px;
+  }
+  .ride button {
+    padding: 0 10px;
+  }
+  .ride .direction > svg {
+    width: 26px;
+  }
+  .velocity {
+    font-size: 12px;
+    padding: 10px;
+    left: 8px;
+    max-width: 46%;
+  }
+  .ride .viewToggle {
+    right: 8px;
+    font-size: 13px;
+  }
+}
+.safetyTray {
+  position: absolute;
+  bottom: 192px;
+  left: 12px;
+  max-width: min(340px, 90vw);
+  z-index: 3;
+  max-height: 50dvh;
+  overflow: auto;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 4px 20px #15284533;
+  color: #122745;
+}
+.safetyTray > div {
+  padding: 12px;
+  font-size: 14px;
+}
+.safetyTray button {
+  background: #eef4ff;
+  color: #1746ba;
+  font-weight: 650;
+}
+.safetyTray button:disabled {
+  opacity: 0.6;
+}
+.safetyTray input,
+.safetyTray small {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
+.tracking {
+  max-width: 470px;
+  margin: 12vh auto;
+  padding: 24px;
+  background: white;
+  border-radius: 20px;
+}
+.nightRide footer,
+.nightRide .safetyTray,
+.nightRide .stepList {
+  background: #142339;
+  color: #eef4ff;
+}
+.nightRide .rideMap .map {
+  filter: brightness(0.78);
+}

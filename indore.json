@@ -1,0 +1,572 @@
+{
+  "junctions": [
+    {
+      "name": "Rajwada",
+      "aliases": [
+        "Rajwada Square"
+      ],
+      "point": [
+        22.7185328,
+        75.8556191
+      ],
+      "osm": "way/191943472",
+      "osmName": "Rajwada Square",
+      "method": "Nominatim highway point"
+    },
+    {
+      "name": "Vijay Nagar Square",
+      "aliases": [
+        "Vijay Nagar"
+      ],
+      "point": [
+        22.7509411,
+        75.8958914
+      ],
+      "osm": "way/191495034",
+      "osmName": "Vijay Nagar Square",
+      "method": "Nominatim highway point"
+    },
+    {
+      "name": "Palasia Square",
+      "aliases": [
+        "Palasia",
+        "Palasiya"
+      ],
+      "point": [
+        22.7237096,
+        75.8866974
+      ],
+      "osm": "node/9469339488",
+      "osmName": "Palasiya Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Bhawarkuan Square",
+      "aliases": [
+        "Bhawarkuan",
+        "Bhanwarkuan"
+      ],
+      "point": [
+        22.6926536,
+        75.8676588
+      ],
+      "osm": "node/6051053901",
+      "osmName": "Bhanwarkuan Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "LIG Square",
+      "aliases": [
+        "LIG"
+      ],
+      "point": [
+        22.7336011,
+        75.8901066
+      ],
+      "osm": "node/9469339491",
+      "osmName": "L. I. G. Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Geeta Bhawan Square",
+      "aliases": [],
+      "point": [
+        22.7183611,
+        75.8843061
+      ],
+      "osm": "node/9469339487",
+      "osmName": "Geeta Bhawan Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Radisson Square",
+      "aliases": [],
+      "point": [
+        22.7493079,
+        75.903541
+      ],
+      "osm": "node/11693037194",
+      "osmName": "radisson square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Bengali Square",
+      "aliases": [],
+      "point": [
+        22.7198324,
+        75.9061647
+      ],
+      "osm": "node/12771710532",
+      "osmName": "Bengali Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Navlakha Square",
+      "aliases": [],
+      "point": [
+        22.6987158,
+        75.8779002
+      ],
+      "osm": "node/9469339484",
+      "osmName": "Navlakha Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Industry House Square",
+      "aliases": [],
+      "point": [
+        22.7274738,
+        75.8880313
+      ],
+      "osm": "node/9469339490",
+      "osmName": "Industry House Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Teen Imli Flyover",
+      "aliases": [
+        "Teen Imli"
+      ],
+      "point": [
+        22.6893498,
+        75.8847713
+      ],
+      "osm": "way/598631665",
+      "osmName": "Teen Imli Flyover",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Khajrana Square",
+      "aliases": [],
+      "point": [
+        22.7317068,
+        75.9022847
+      ],
+      "osm": "node/12980333505",
+      "osmName": "Khajrana Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Airport Road",
+      "aliases": [],
+      "point": [
+        22.7211046,
+        75.8377443
+      ],
+      "osm": "way/191943262",
+      "osmName": "Airport Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Super Corridor",
+      "aliases": [],
+      "point": [
+        22.7354177,
+        75.7954513
+      ],
+      "osm": "way/191494982",
+      "osmName": "Super Corridor",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Mhownaka Square",
+      "aliases": [],
+      "point": [
+        22.7053923,
+        75.8436552
+      ],
+      "osm": "node/2659656248",
+      "osmName": "Mhownaka Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Janjeerwala Square",
+      "aliases": [],
+      "point": [
+        22.7265934,
+        75.8810078
+      ],
+      "osm": "node/12971860592",
+      "osmName": "Janjeerwala Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Rajiv Gandhi Square",
+      "aliases": [],
+      "point": [
+        22.6828998,
+        75.8573404
+      ],
+      "osm": "node/9523836975",
+      "osmName": "Rajiv Gandhi Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "G.P.O Square",
+      "aliases": [],
+      "point": [
+        22.7073838,
+        75.8787958
+      ],
+      "osm": "node/9469339485",
+      "osmName": "G.P.O Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Satya Sai Square",
+      "aliases": [],
+      "point": [
+        22.7551996,
+        75.8967627
+      ],
+      "osm": "node/12971860591",
+      "osmName": "Satya Sai Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "Patnipura Square",
+      "aliases": [],
+      "point": [
+        22.7397373,
+        75.8809597
+      ],
+      "osm": "way/191617846",
+      "osmName": "Patnipura Square",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Bombay Hospital Square",
+      "aliases": [],
+      "point": [
+        22.7534698,
+        75.9040716
+      ],
+      "osm": "node/11693044269",
+      "osmName": "Bombay Hospital Square",
+      "method": "OSM node"
+    },
+    {
+      "name": "MR10 Bypass Square",
+      "aliases": [],
+      "point": [
+        22.759046,
+        75.9351873
+      ],
+      "osm": "node/9520848863",
+      "osmName": "MR10 Bypass Square",
+      "method": "OSM node"
+    }
+  ],
+  "roads": [
+    {
+      "name": "AB Road",
+      "aliases": [
+        "Agra-Bombay Road"
+      ],
+      "point": [
+        22.6755935,
+        75.8457726
+      ],
+      "osm": "way/191972096",
+      "osmName": "Agra-Bombay Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "MR-10",
+      "aliases": [
+        "MR10"
+      ],
+      "point": [
+        22.763954,
+        75.8709101
+      ],
+      "osm": "way/191494976",
+      "osmName": "MR10",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Ring Road",
+      "aliases": [],
+      "point": [
+        22.7705772,
+        75.9087341
+      ],
+      "osm": "way/191495016",
+      "osmName": "Ring Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Super Corridor",
+      "aliases": [],
+      "point": [
+        22.7354177,
+        75.7954513
+      ],
+      "osm": "way/191494982",
+      "osmName": "Super Corridor",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Airport Road",
+      "aliases": [],
+      "point": [
+        22.7211046,
+        75.8377443
+      ],
+      "osm": "way/191943262",
+      "osmName": "Airport Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Kanadia Road",
+      "aliases": [],
+      "point": [
+        22.7198678,
+        75.9059062
+      ],
+      "osm": "way/191775038",
+      "osmName": "Kanadia Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Sapna Sangeeta Road",
+      "aliases": [],
+      "point": [
+        22.6980462,
+        75.8647451
+      ],
+      "osm": "way/191943414",
+      "osmName": "Sapna Sangeeta Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Bhanwarkuan Road",
+      "aliases": [],
+      "point": [
+        22.6979527,
+        75.8648064
+      ],
+      "osm": "way/191943409",
+      "osmName": "Bhanwarkuan Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Ujjain Road",
+      "aliases": [],
+      "point": [
+        22.7574579,
+        75.8483246
+      ],
+      "osm": "way/191926801",
+      "osmName": "Ujjain Road",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Khandwa Road",
+      "aliases": [],
+      "point": [
+        22.6383674,
+        75.8883765
+      ],
+      "osm": "way/1026750467",
+      "osmName": "Khandwa Road",
+      "method": "First OSM way vertex"
+    }
+  ],
+  "hospitals": [
+    {
+      "name": "MY Hospital",
+      "aliases": [
+        "Maharaja Yeshwantrao Hospital"
+      ],
+      "point": [
+        22.7135344,
+        75.8795567
+      ],
+      "osm": "node/6207167686",
+      "osmName": "M Y HOSPITAL",
+      "method": "OSM node"
+    },
+    {
+      "name": "Choithram Hospital",
+      "aliases": [],
+      "point": [
+        22.6909048,
+        75.8507479
+      ],
+      "osm": "way/191997085",
+      "osmName": "Choithram Hospital and Research Centre",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Bombay Hospital",
+      "aliases": [],
+      "point": [
+        22.7537471,
+        75.903738
+      ],
+      "osm": "way/150514180",
+      "osmName": "Bombay Hospital",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "CHL CBCC Cancer Centre",
+      "aliases": [],
+      "point": [
+        22.7322143,
+        75.8886286
+      ],
+      "osm": "way/191774908",
+      "osmName": "CHL CBCC Cancer Centre",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Apollo Hospital",
+      "aliases": [],
+      "point": [
+        22.7575542,
+        75.8848492
+      ],
+      "osm": "way/677243271",
+      "osmName": "Apollo Hospital",
+      "method": "First OSM way vertex"
+    },
+    {
+      "name": "Medanta",
+      "aliases": [],
+      "point": [
+        22.7487476,
+        75.8959419
+      ],
+      "osm": "node/6202661032",
+      "osmName": "Medanta",
+      "method": "OSM node"
+    },
+    {
+      "name": "Vishesh Jupiter Hospital",
+      "aliases": [],
+      "point": [
+        22.6845473,
+        75.8816383
+      ],
+      "osm": "node/9504327575",
+      "osmName": "Vishesh Jupiter Hospital",
+      "method": "OSM node"
+    },
+    {
+      "name": "Aurobindo Hospital",
+      "aliases": [],
+      "point": [
+        22.7972182,
+        75.8451918
+      ],
+      "osm": "node/7016647053",
+      "osmName": "Shri Aurobindo Institute Of Medical Sciences",
+      "method": "OSM node"
+    },
+    {
+      "name": "Greater Kailash Hospital",
+      "aliases": [],
+      "point": [
+        22.7250815,
+        75.8904652
+      ],
+      "osm": "node/1802056893",
+      "osmName": "Greater Kailash Hospital",
+      "method": "OSM node"
+    },
+    {
+      "name": "Geeta Bhawan Hospital",
+      "aliases": [],
+      "point": [
+        22.7181283,
+        75.8874493
+      ],
+      "osm": "node/6207062087",
+      "osmName": "Geeta Bhawan Hospital",
+      "method": "OSM node"
+    }
+  ],
+  "corridors": [
+    [
+      "Rajwada",
+      "Vijay Nagar Square"
+    ],
+    [
+      "Palasia Square",
+      "LIG Square"
+    ],
+    [
+      "Bhawarkuan Square",
+      "Rajwada"
+    ],
+    [
+      "Geeta Bhawan Square",
+      "Palasia Square"
+    ],
+    [
+      "Radisson Square",
+      "Khajrana Square"
+    ],
+    [
+      "Bengali Square",
+      "Khajrana Square"
+    ],
+    [
+      "Navlakha Square",
+      "Bhawarkuan Square"
+    ],
+    [
+      "Industry House Square",
+      "Vijay Nagar Square"
+    ],
+    [
+      "Teen Imli Flyover",
+      "Navlakha Square"
+    ],
+    [
+      "Khajrana Square",
+      "Palasia Square"
+    ],
+    [
+      "Airport Road",
+      "Rajwada"
+    ],
+    [
+      "Super Corridor",
+      "Airport Road"
+    ],
+    [
+      "Mhownaka Square",
+      "Bhawarkuan Square"
+    ],
+    [
+      "Janjeerwala Square",
+      "Palasia Square"
+    ],
+    [
+      "Rajiv Gandhi Square",
+      "Bhawarkuan Square"
+    ],
+    [
+      "G.P.O Square",
+      "Geeta Bhawan Square"
+    ],
+    [
+      "Satya Sai Square",
+      "Vijay Nagar Square"
+    ],
+    [
+      "Patnipura Square",
+      "LIG Square"
+    ],
+    [
+      "Bombay Hospital Square",
+      "Radisson Square"
+    ],
+    [
+      "MR10 Bypass Square",
+      "Radisson Square"
+    ]
+  ]
+}

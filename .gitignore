@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.log
+__pycache__/
+*.sqlite*
+
+vehicle-data/
+.venv-yolo/
+
+
+# Local tools, generated drafts and private credentials
+/tmp/
+.venv*/
+*.pem
+*.key
+*.p12
+*.pt
+*.onnx
+*.db
+*.db-*
+*.mp4
+*.avi
+*.mov
+*.mkv
